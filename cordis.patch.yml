@@ -1,0 +1,8 @@
+# Paper Plane X plugin bundle patch: insert the plugin row into the host
+# Loader. The browser half ships via exports["./client"], discovered through
+# the package.json dsh.client declaration; the node half is an empty apply that
+# exists only so the row appears in the Loader.
+
+- insert:
+    - id: ppx
+      name: paper-plane-x-dsh
